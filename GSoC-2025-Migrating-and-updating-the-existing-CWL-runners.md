@@ -52,7 +52,7 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ## Detailed Proposal 
 
-[Detailed Proposal Link (Google Doc)](https://drive.google.com/file/d/13aONxjQD2nFr0WQTzqXSk7RzvdJJmtUi/view?usp=sharing)
+[Detailed Proposal Link (Google Drive)](https://drive.google.com/file/d/13aONxjQD2nFr0WQTzqXSk7RzvdJJmtUi/view?usp=sharing)
 
 ## Participants
 
