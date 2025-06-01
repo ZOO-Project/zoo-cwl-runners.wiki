@@ -76,6 +76,11 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 * Created ZOO-Project wiki page on GitHub and updated the proposal in the zoo repository, where all my weekly reports will be uploaded for feedback and suggestions
 * Study GSoC students guide and the OSGeo recommendations for students.
 
+# Community Bonding Report
+
+* Created my OSGeo user profile and linked it on the Accepted Students wiki page.
+* Joined relevant communication platforms (OSGeo Discourse, ZOO-Chat, mailing list, etc.).
+* Engaged with my mentor and got clarity on deliverables and expectations.
 
 ### Week -0
 
