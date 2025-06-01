@@ -101,15 +101,6 @@ Documentation & Testing: Create detailed documentation on repository organizatio
  
 * No, I am not currently blocked on anything.
 
-## First Coding Period
-### Week -0
-
-TBD
-
-### Week 1
-
-TBD
-
 
 ## First Coding Period
 
