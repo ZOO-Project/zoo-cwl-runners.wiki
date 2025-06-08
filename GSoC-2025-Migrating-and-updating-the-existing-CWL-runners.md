@@ -106,7 +106,31 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### Week 1
 
-TBD
+* Week 1 - Report (June 2nd - June 8th)
+
+### What did I get done this week?
+
+* Cloned the following repositories locally:
+   * zoo-calrissian-runner
+   * zoo-argowf-runner
+   * eoepca-zoo-wes-runner
+
+* Created a dedicated workspace directory with structured subfolders for each runner and common components.
+
+* Set up three separate virtual environments:
+   * env_calrissian
+   * env_argowf
+   * env_wes
+
+* Installed all required dependencies and libraries in each environment, including:
+   * pycalrissian
+   * hera-workflows
+   * pyyaml, attrs, cwl-utils, loguru, etc.
+
+* Verified each environment individually to ensure that all modules and internal dependencies were working.
+
+   * The system is now fully configured and ready for development work to begin in Week 2.
+
 
 ### Week 2
 
