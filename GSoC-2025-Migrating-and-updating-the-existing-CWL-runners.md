@@ -134,6 +134,7 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### Week 2
 * Week 2 - Report (June 9th - June 15th)
+### What did I get done this week?
 
 **Before Mentor’s Feedback:**
 
