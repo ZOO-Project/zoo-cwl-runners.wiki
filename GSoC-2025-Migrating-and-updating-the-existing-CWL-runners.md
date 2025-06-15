@@ -138,17 +138,15 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### What did I get done this week?
 
-** Before Mentor’s Feedback: **
+* Before Mentor’s Feedback: 
+  * All three CWL runners (zoo-wes-runner, zoo-calrissian-runner, zoo-argowf-runner) were directly copied into a monolithic integration repository (zoo-cwl-runners) for easier development and testing.
+  * A mock ZooStub and a reusable abstract class BaseZooRunner were created to allow shared logic and local testing without needing the full ZOO back-end.
+  * Initial functional integration for ZooWESRunner was completed and tested.
 
-* All three CWL runners (zoo-wes-runner, zoo-calrissian-runner, zoo-argowf-runner) were directly copied into a monolithic integration repository (zoo-cwl-runners) for easier development and testing.
-* A mock ZooStub and a reusable abstract class BaseZooRunner were created to allow shared logic and local testing without needing the full ZOO back-end.
-* Initial functional integration for ZooWESRunner was completed and tested.
-
-** After Mentor’s Feedback: **
-
-* Completely restructured the repository layout to align with the ZOO-Project architecture
-* Unified Python environment created (zoo-project-env) with compatible dependencies for all runners.
-* Updated all imports and paths so each runner can now be invoked externally through a single-entry-point design.
+* After Mentor’s Feedback: 
+  * Completely restructured the repository layout to align with the ZOO-Project architecture
+  * Unified Python environment created (zoo-project-env) with compatible dependencies for all runners.
+  * Updated all imports and paths so each runner can now be invoked externally through a single-entry-point design.
 
 
 
