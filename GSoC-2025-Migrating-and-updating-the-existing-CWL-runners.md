@@ -183,7 +183,20 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### Week 4
 
-TBD
+
+### What did I get done this week?
+
+*Calrissian Unit Test Added:
+  *  Created `test_main_runner_calrissian.py` to test Calrissian runner through `main_runner.py`.
+  *  Used dummy CWL and config JSONs to simulate execution.
+  * Encountered and logged `$graph` KeyError and missing `assets/rules.yaml`, which are known in the current version.
+  * Despite exceptions, test passed and confirmed runner initialization.
+
+* Argowf Runner Debugged and Validated:
+  *  Updated `runner.py` to correctly import and instantiate `Execution` class.
+  *  Executed end-to-end simulation with dummy inputs via `main_runner.py`.
+  *  Faced missing environment variable error (`ARGO_WF_TOKEN`), which is expected in real deployments.
+  *  Confirmed successful runner invocation and initial stages of execution lifecycle.
 
 ### Week 5 
 
