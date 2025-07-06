@@ -202,7 +202,7 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### What did I get done this week?
 
-* ⁠Implemented and validated the test for ZooWESRunner[1]:
+* ⁠Implemented and validated the test for ZooWESRunner:
     * Created a test script using pytest that calls main_runner.py with dummy CWL, input, output, and configuration JSONs.
     * Ensured the correct runner initialisation message (Initialised Wes runner) was printed.
 * ⁠Resolved multiple runtime errors:
