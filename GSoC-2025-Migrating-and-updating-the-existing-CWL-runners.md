@@ -200,7 +200,21 @@ Documentation & Testing: Create detailed documentation on repository organizatio
 
 ### Week 5 
 
-TBD
+### What did I get done this week?
+
+* ⁠Implemented and validated the test for ZooWESRunner[1]:
+    * Created a test script using pytest that calls main_runner.py with dummy CWL, input, output, and configuration JSONs.
+    * Ensured the correct runner initialisation message (Initialised Wes runner) was printed.
+* ⁠Resolved multiple runtime errors:
+    * Added missing methods: assert_parameters, get_processing_parameters, get_workflow_inputs.
+    * Ensured WES runner could inherit behaviour from BaseRunner.
+    * Fixed issues due to NoneType in httpx.BasicAuth initialisation.
+* ⁠Verified ZooWESRunner test output:
+    * Despite a simulated 404, the test flow and runner integration were confirmed to work.
+    * Avoided mocking or full network interaction to keep tests lightweight.
+* ⁠Analysed and documented structural differences between runners:
+    * Noted that ZooConf, ZooInputs, ZooOutputs, and CWLWorkflow were used in Calrissian and ArgoWF but are missing in WES.
+    * Decided to address unification in Week 6 to maintain modular structure.
 
 ### Week 6 
 
