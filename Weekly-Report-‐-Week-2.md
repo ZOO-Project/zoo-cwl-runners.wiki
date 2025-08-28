@@ -23,6 +23,6 @@
 
 ## Links: 
 
-* [1] - [zpp-clarissian-runner](https://github.com/Aryankhare1225/zoo-calrissian-runner)
+* [1] - [zoo-clarissian-runner](https://github.com/Aryankhare1225/zoo-calrissian-runner)
 * [2] - [zoo-argowf-runner](https://github.com/Aryankhare1225/zoo-argowf-runner)
 * [3] - [zoo-wes-runner](https://github.com/Aryankhare1225/zoo-wes-runner)
