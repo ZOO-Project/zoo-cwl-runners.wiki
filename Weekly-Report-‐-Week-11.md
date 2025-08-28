@@ -44,5 +44,5 @@
 
 ## Links:
 
-[1][zoo-runner-common](https://github.com/Aryankhare1225/zoo-runner-common)
-[2][zoo-cwl-runners](https://github.com/Aryankhare1225/zoo-cwl-runners)
+* [1][zoo-runner-common](https://github.com/Aryankhare1225/zoo-runner-common)
+* [2][zoo-cwl-runners](https://github.com/Aryankhare1225/zoo-cwl-runners)
