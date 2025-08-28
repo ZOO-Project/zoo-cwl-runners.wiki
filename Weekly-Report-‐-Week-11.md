@@ -1,5 +1,6 @@
-## Progress Report for Week 11 (Aug 11 – Aug 17)
-**1. What did I get done this week?**
+## Week 12 - Report (18th Aug - 24th Aug)
+
+## What did I get done this week?
 
 * CI split into Unit & Integration jobs in zoo-cwl-runners:
   * Unit job runs minimal tests under tests/unit with Python 3.10.
@@ -17,7 +18,7 @@
   * Unit job: main_runner.py imports runners at import-time; causes ModuleNotFoundError without installed runners.
   * Integration job: zoo-template-common packaging not yet recognized; Calrissian runner may still need special handling due to pycalrissian.
 
-**2. Plan for Next Week :**
+## What do I plan on doing next week?
 * Finish packaging for zoo-template-common
 
   * Create zoo_template_common/ folder, move common_execution_handler.py & common_stac_io.pyinside, add __init__.py, keep Poetry pyproject.toml.
@@ -37,11 +38,11 @@
   * Once green, add GitHub Actions badge to README.md.
   * Document the CI layout (unit vs integration, how deps are checked out/installed).
 
-**3. Am I blocked on anything?**
+## Am I blocked on anything?
   * No, I am not currently blocked on anything.
 ###
 
-**4. Refrences:**
+**Links:**
 
 [1] - https://github.com/Aryankhare1225/zoo-runner-common
 [2] - https://github.com/Aryankhare1225/zoo-cwl-runners
