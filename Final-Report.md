@@ -35,7 +35,7 @@ No Centralized Testing:  Each runner had separate testing setups, leading to i
 
 This section enumerates **all concrete outcomes** delivered in the project: code artifacts, structural refactors, packaging work, CI/CD, tests, documentation, and process improvements. It’s designed so a maintainer can quickly see what exists now, where to find it, and how it improves ZOO-Project sustainability.
 
----
+
 
 ## 1) Architecture & Organization
 
@@ -56,7 +56,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
   - Consumers: runners and templates.
   - Providers: `zoo-runner-common`, `zoo-template-common`.
 
----
+
 
 ## 2) Common Libraries (New, Packaged, Reusable)
 
@@ -76,7 +76,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
   - Proper **package layout** (`zoo_template_common/…`, `py-modules` for `zoo-runner-common`).
   - **Tags** prepared for initial baseline (`v0.1.0`).
 
----
+
 
 ## 3) Runners Refactor (WES, ArgoWF, Calrissian)
 
@@ -94,7 +94,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 - **Limitations Acknowledged**
   - **Calrissian** CI excluded due to `pycalrissian` distribution constraints; documented as known limitation without blocking other outcomes.
 
----
+
 
 ## 4) Service Templates Standardization (4 Repos)
 
@@ -107,7 +107,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
   - Templates remain **separate** (no central template repo), as requested.
   - Function-specific overrides supported via `**kwargs` in handlers.
 
----
+
 
 ## 5) CI/CD (GitHub Actions) — Repeatable & Fast
 
@@ -128,7 +128,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 
 - **Outcome:** Continuous verification of structure, imports, and basic instantiation; stable foundation for future full E2E tests.
 
----
+
 
 ## 6) Testing Outcomes
 
@@ -145,7 +145,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
   - `pytest.ini`, markers, and selective `-k` usage formalized.
   - Suite is intentionally **lightweight** for CI; extensible later for E2E.
 
----
+
 
 ## 7) Documentation & Onboarding
 
@@ -161,7 +161,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 
 - **Outcome:** Faster onboarding for new contributors; shared vocabulary and expectations across repos.
 
----
+
 
 ## 8) Dependency & Environment Stabilization
 
@@ -175,7 +175,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 
 - **Outcome:** Reproducible builds and green CI across all jobs.
 
----
+
 
 ## 9) Developer Experience (DX) Improvements
 
@@ -190,7 +190,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 
 - **Outcome:** Lower barrier to entry for contributors; predictable patterns across repos.
 
----
+
 
 ## 10) Governance & Maintenance Benefits
 
@@ -205,7 +205,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 - **Documented Limitations**
   - Transparent note on Calrissian/`pycalrissian` and next steps; avoids hidden pitfalls.
 
----
+
 
 ## 11) Items Deferred (Transparent Scope Boundary)
 
@@ -218,7 +218,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 - **PyPI Publications**
   - Commons are package-ready; publish to PyPI/testPyPI as a follow-up (semantic versioning, release automation).
 
----
+
 
 ## 12) Net Impact
 
@@ -228,7 +228,7 @@ This section enumerates **all concrete outcomes** delivered in the project: code
 - **Community Onboarding Up**: Guides and READMEs reduce ramp-up time.  
 - **Standards Alignment**: Cleaner path to OGC API–Processes compliance across backends.
 
----
+
 
 **In one line:** The project transformed a fragmented, duplicated ecosystem into a **modular, tested, and documented platform** with a single entry point, shared libraries, and CI — setting up ZOO-Project for easier growth and community contributions.
 
