@@ -26,7 +26,7 @@
 
 ## Links: 
 
--[1][zoo-service-template](https://github.com/Aryankhare1225/zoo-service-template)
--[2][eoepca-proc-service-template](https://github.com/Aryankhare1225/eoepca-proc-service-template)
--[3][eoepca-proc-service-template-wes](https://github.com/Aryankhare1225/eoepca-proc-service-template-wes)
--[4][zoo-argo-wf-proc-service-template](https://github.com/Aryankhare1225/zoo-argo-wf-proc-service-template)
+*[1][zoo-service-template](https://github.com/Aryankhare1225/zoo-service-template)
+*[2][eoepca-proc-service-template](https://github.com/Aryankhare1225/eoepca-proc-service-template)
+*[3][eoepca-proc-service-template-wes](https://github.com/Aryankhare1225/eoepca-proc-service-template-wes)
+*[4][zoo-argo-wf-proc-service-template](https://github.com/Aryankhare1225/zoo-argo-wf-proc-service-template)
