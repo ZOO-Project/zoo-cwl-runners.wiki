@@ -24,4 +24,4 @@
 
 ##Links: 
 
-* [1][Calrissian runner](https://github.com/Aryankhare1225/zoo-calrissian-runner)
+* [1] [zoo-calrissian-runner](https://github.com/EOEPCA/zoo-calrissian-runner)
