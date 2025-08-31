@@ -332,7 +332,6 @@ While this project achieved its main objectives — consolidating runners, refac
 
 # Links
 
-* **Weekly Reports & Updates:** [View Weekly Reports](https://github.com/Aryankhare1225/zoo-cwl-runners/wiki)
 * **Project Proposal:** [Google Docs Proposal](https://drive.google.com/file/d/11Vlab5uULXc5wjvP1j2P_OJsp2sUdo51/view?usp=sharing)
-* **Project Wiki:** [Project Wiki Home](https://github.com/Aryankhare1225/zoo-cwl-runners/wiki)
-* **Final Report:** [View Final Report](https://github.com/Aryankhare1225/zoo-cwl-runners/wiki/Final-Report)
+* **Project Wiki:** [Project Wiki Home](https://github.com/ZOO-Project/zoo-cwl-runners/wiki)
+* **Final Report:** [View Final Report](https://github.com/ZOO-Project/zoo-cwl-runners/wiki/Final-Report)
