@@ -21,4 +21,4 @@
 
 ## Links: 
 
-* [1][zoo-template-common](https://github.com/Aryankhare1225/zoo-template-common)
+* [1][zoo-template-common](https://github.com/ZOO-Project/zoo-template-common)
