@@ -30,4 +30,4 @@
 
 * No, I am not blocked anywhere
 
-Links: [zoo-wes-runner](https://github.com/Aryankhare1225/zoo-wes-runner)
+* [3] [zoo-wes-runner](https://github.com/ZOO-Project/zoo-wes-runner)
