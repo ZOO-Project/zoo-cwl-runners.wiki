@@ -49,5 +49,5 @@
 
 ## Links: 
 
-* [1][zoo-template-common](https://github.com/Aryankhare1225/zoo-template-common)
-* [2][zoo-runner-common](https://github.com/Aryankhare1225/zoo-runner-common)
+* [1][zoo-template-common](https://github.com/ZOO-Project/zoo-template-common)
+* [2][zoo-runner-common](https://github.com/ZOO-Project/zoo-runner-common)
