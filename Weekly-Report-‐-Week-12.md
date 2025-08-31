@@ -29,4 +29,4 @@
 
 ## Links: 
 
-* [1][zoo-cwl-runners](https://github.com/Aryankhare1225/zoo-cwl-runners)
+* [1][zoo-cwl-runners](https://github.com/ZOO-Project/zoo-cwl-runners)
