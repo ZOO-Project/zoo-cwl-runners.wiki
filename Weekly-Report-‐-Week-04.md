@@ -27,6 +27,6 @@
 
 ## Links: 
 
-* [1] [zoo-calrissian-runner](https://github.com/Aryankhare1225/zoo-calrissian-runner)
-* [2] [zoo-argowf-runner](https://github.com/Aryankhare1225/zoo-argowf-runner)
-* [3] [main_runner.py](https://github.com/Aryankhare1225/zoo-cwl-runners/blob/main/main_runner.py)
+* [1] [zoo-calrissian-runner](https://github.com/EOEPCA/zoo-calrissian-runner)
+* [2] [zoo-argowf-runner](https://github.com/ZOO-Project/zoo-argowf-runner)
+* [3] [main_runner.py](https://github.com/ZOO-Project/zoo-cwl-runners/blob/main/main_runner.py)
